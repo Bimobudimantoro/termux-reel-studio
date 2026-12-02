@@ -1,0 +1,16 @@
+{
+  "name": "termux-reel-studio",
+  "version": "1.0.0",
+  "description": "Turn an HTML file into a narrated 1080x1920 vertical video, rendered entirely on an Android phone with Termux.",
+  "main": "src/render.js",
+  "bin": { "reel": "reel.sh" },
+  "scripts": {
+    "demo": "node src/render.js examples/demo.html demo.mp4",
+    "test": "FAKE_TTS=1 FPS=5 node src/render.js examples/demo.html /tmp/reel-test.mp4"
+  },
+  "keywords": ["termux", "android", "video", "reels", "shorts", "tts", "gemini", "puppeteer", "ffmpeg", "html"],
+  "author": "Bimo Budimantoro",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": { "msedge-tts": "^2.1.1", "puppeteer-core": "^26.0.0" }
+}
